@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ab-acts-a14",
+    "slug": "alberta",
+    "repo": "lean-alberta-law",
+    "code": "A-14",
+    "title": "Alberta Bill of Rights · s. 0.1",
+    "anchor": "body:0.1",
+    "languages": [
+      "en"
+    ],
+    "file": "golden/acts-A14.json",
+    "sha256": "4302b2c9a8f564dfc88ff7975d3e921c040265b28441719385734e041d90a2de",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "review": "Test an included and an excluded provision. Review English only."
+  }
+]
