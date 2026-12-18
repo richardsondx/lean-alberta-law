@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ab-regs-2024-005",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/2024_005",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-12.lean"
+    }
+  },
+  {
+    "id": "ab-regs-2015-032",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/2015_032",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-09.lean"
+    }
+  },
+  {
+    "id": "ab-regs-2007-119",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/2007_119",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-06.lean"
+    }
+  },
+  {
+    "id": "ab-regs-1999-173",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/1999_173",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-03.lean"
+    }
+  },
+  {
+    "id": "ab-regs-1994-242",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/1994_242",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-02.lean"
+    }
+  },
+  {
+    "id": "ab-regs-2004-189",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/2004_189",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-05.lean"
+    }
+  },
+  {
+    "id": "ab-regs-2004-191",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Regs/2004_191",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/regulations-06.lean"
+    }
+  },
+  {
+    "id": "ab-acts-l05",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Acts/L05",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/acts-05.lean"
+    }
+  }
+]
