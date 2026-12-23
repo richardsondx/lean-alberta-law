@@ -1,5 +1,21 @@
 [
   {
+    "id": "ab-acts-a14",
+    "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+    "instrument": "Acts/A14",
+    "sections": {
+      "en": [
+        "0.1"
+      ]
+    },
+    "estimatedRules": 3,
+    "definitionClosure": 2,
+    "status": "reviewed",
+    "evidence": {
+      "en": "Gen/acts-01.lean"
+    }
+  },
+  {
     "id": "ab-regs-2024-005",
     "revision": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
     "instrument": "Regs/2024_005",
@@ -13,9 +29,9 @@
         "6"
       ]
     },
-    "estimatedRules": null,
-    "definitionClosure": null,
-    "status": "needs-reading",
+    "estimatedRules": 8,
+    "definitionClosure": 3,
+    "status": "reviewed",
     "evidence": {
       "en": "Gen/regulations-12.lean"
     }
